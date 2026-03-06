@@ -1,0 +1,23 @@
+- [x] Backend Setup and Configuration
+  - [x] Update `pyproject.toml` with dependencies (`fastapi`, `langchain-openai`, `python-dotenv`, `pydantic`, `pydantic-settings`, `uvicorn`)
+  - [x] Create `core/config.py` for managing Azure OpenAI environment variables
+
+- [x] AI Service Implementation
+  - [x] Create `services/ai_service.py` using `AzureChatOpenAI`
+  - [x] Build PromptTemplate and Pydantic output parsers for 4-line summary, sentiment, and emoji-highlighted sentences
+- [x] API Endpoints
+  - [x] Create `api/routes.py` with `POST /api/analyze` endpoint
+  - [x] Update `main.py` to include routers and configure CORS
+- [x] Frontend Setup and Dependencies
+  - [x] Scaffold Vite React project and configure path aliases (`@/*`)
+  - [x] Install styling and utility dependencies (`tailwindcss`, `@tailwindcss/vite`, `lucide-react`)
+  - [x] Configure `vite.config.ts`, `index.css`, and initialize `shadcn/ui`
+  - [x] Create API service client `src/services/api.ts`
+- [x] UI Component Development (using shadcn/ui)
+  - [x] Install shadcn/ui components (`card`, `button`, `textarea`, `badge`)
+  - [x] Build `InputForm` component (large `Textarea`, `Button` with loading state)
+  - [x] Build `ResultsDisplay` component (typography block, `Badge` for sentiment, colored highlighted sentences)
+- [x] Integration and Assembly
+  - [x] Assemble `App.tsx` layout
+  - [x] Integrate React state management for end-to-end data flow
+  - [x] Test the translation flow with sample text
